@@ -1,0 +1,1 @@
+print("My name is Iqra","I am 20 years old","I am from Anand","my favorite programming language is python")
