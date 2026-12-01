@@ -1,0 +1,10 @@
+Task1:deactive
+
+command:
+deactivate
+
+(test_env) PS C:\Users\SAHID\OneDrive\Desktop\Python-Internship-BB7-2026-deactivate
+
+Task2:Delete Environment
+
+Manually delete the test_env folder

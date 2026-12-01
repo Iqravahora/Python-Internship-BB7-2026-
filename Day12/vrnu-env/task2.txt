@@ -1,0 +1,8 @@
+Task:Activate Vertual Environment
+
+command:
+.\test_env\Scripts\Activate.ps1
+
+
+PS C:\Users\SAHID\OneDrive\Desktop\Python-Internship-BB7-2026> Activate.ps1
+

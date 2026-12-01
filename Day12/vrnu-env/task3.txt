@@ -1,0 +1,9 @@
+Task:Ckecked Installed Packages
+
+command:
+pip list
+
+(test_env) PS C:\Users\SAHID\OneDrive\Desktop\Python-Internship-BB7-2026> pip list
+Package Version
+------- -------
+pip     26.2.2

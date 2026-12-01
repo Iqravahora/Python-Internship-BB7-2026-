@@ -1,0 +1,7 @@
+Task:Create Virtual Environment
+
+command:
+python -m venv test_env
+
+PS C:\Users\SAHID\OneDrive\Desktop\Python-Internship-BB7-2026> python -m venv test_env
+
