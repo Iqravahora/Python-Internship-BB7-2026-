@@ -20,15 +20,6 @@ that helps users find duplicate files in a folder.
 - Hashlib
 - OS
 
-## Installation
-
-Install the required packages
-pip install -r requirements.txt
-
-## How to Run
-
-python main.py
-
 ## Project Type
 
 Python Automation Project
