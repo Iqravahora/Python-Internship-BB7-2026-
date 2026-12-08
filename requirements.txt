@@ -1,0 +1,9 @@
+#Duplicate File Finder
+#No extra python package required.
+#Uses Python built-in modules:
+#tkinter
+#Pathlib
+#hashlib
+#csv
+#time
+#collections

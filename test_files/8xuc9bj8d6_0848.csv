@@ -1,0 +1,16 @@
+id,item,quantity,region
+0,cable,320,north
+1,gear,158,south
+2,gear,313,north
+3,gear,389,east
+4,apple,73,east
+5,cable,397,west
+6,cable,475,south
+7,bolt,158,east
+8,bolt,192,north
+9,bolt,67,east
+10,paper,154,east
+11,cable,395,west
+12,apple,78,north
+13,gear,43,north
+14,paper,94,west
